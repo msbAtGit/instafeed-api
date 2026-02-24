@@ -1,0 +1,204 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "username": "codeacademy_official",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 1245,
+      "comments": 89,
+      "description": "Build Product Cards using Fetch API 🔥 #javascript #webdev",
+      "timestamp": "2 hours ago"
+    },
+    {
+      "id": 2,
+      "username": "frontend_master",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 980,
+      "comments": 45,
+      "description": "Understanding async/await made simple 🚀",
+      "timestamp": "5 hours ago"
+    },
+    {
+      "id": 3,
+      "username": "ai_bootcamp",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 2140,
+      "comments": 120,
+      "description": "Students building real world projects with API integration 💡",
+      "timestamp": "1 day ago"
+    },
+    {
+      "id": 4,
+      "username": "fullstack_journey",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 670,
+      "comments": 33,
+      "description": "DOM manipulation practice session 👨‍💻",
+      "timestamp": "2 days ago"
+    },
+    {
+      "id": 5,
+      "username": "design_to_code",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 1500,
+      "comments": 75,
+      "description": "Turning UI designs into responsive layouts 🎨",
+      "timestamp": "3 days ago"
+    },
+    {
+      "id": 6,
+      "username": "js_daily",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 845,
+      "comments": 29,
+      "description": "Mastering array methods like map, filter and reduce 🔥",
+      "timestamp": "4 days ago"
+    },
+    {
+      "id": 7,
+      "username": "backend_builder",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 1120,
+      "comments": 52,
+      "description": "Building REST APIs with FastAPI ⚡",
+      "timestamp": "5 days ago"
+    },
+    {
+      "id": 8,
+      "username": "reactive_dev",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 1740,
+      "comments": 95,
+      "description": "State management simplified 🚀",
+      "timestamp": "6 days ago"
+    },
+    {
+      "id": 9,
+      "username": "coding_mentor",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 630,
+      "comments": 21,
+      "description": "Helping students understand callbacks clearly 👏",
+      "timestamp": "1 week ago"
+    },
+    {
+      "id": 10,
+      "username": "tech_bootcamp",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 2890,
+      "comments": 160,
+      "description": "Demo Day Highlights 🎉 #studentprojects",
+      "timestamp": "1 week ago"
+    },
+    {
+      "id": 11,
+      "username": "uiux_lab",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 710,
+      "comments": 34,
+      "description": "Minimal UI design inspiration 💡",
+      "timestamp": "8 days ago"
+    },
+    {
+      "id": 12,
+      "username": "python_dev",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 1380,
+      "comments": 67,
+      "description": "Clean code practices in Python 🐍",
+      "timestamp": "9 days ago"
+    },
+    {
+      "id": 13,
+      "username": "dev_tips",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 540,
+      "comments": 19,
+      "description": "Always handle API errors properly ⚠️",
+      "timestamp": "10 days ago"
+    },
+    {
+      "id": 14,
+      "username": "cloud_builder",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 920,
+      "comments": 41,
+      "description": "Deploying apps to the cloud made simple ☁️",
+      "timestamp": "11 days ago"
+    },
+    {
+      "id": 15,
+      "username": "debug_master",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 810,
+      "comments": 28,
+      "description": "Debug smarter, not harder 🛠️",
+      "timestamp": "12 days ago"
+    },
+    {
+      "id": 16,
+      "username": "startup_coder",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 1650,
+      "comments": 88,
+      "description": "Building MVPs in record time 🚀",
+      "timestamp": "13 days ago"
+    },
+    {
+      "id": 17,
+      "username": "algorithms_daily",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 470,
+      "comments": 14,
+      "description": "Practicing problem solving every day 💪",
+      "timestamp": "2 weeks ago"
+    },
+    {
+      "id": 18,
+      "username": "fullstack_ai",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 2210,
+      "comments": 130,
+      "description": "Integrating AI features into web apps 🤖",
+      "timestamp": "2 weeks ago"
+    },
+    {
+      "id": 19,
+      "username": "code_review_pro",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 590,
+      "comments": 23,
+      "description": "Code review session insights 🧠",
+      "timestamp": "3 weeks ago"
+    },
+    {
+      "id": 20,
+      "username": "mentor_connect",
+      "profilePic": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "image": "https://developers.elementor.com/docs/assets/img/elementor-placeholder-image.png",
+      "likes": 1320,
+      "comments": 58,
+      "description": "Weekly mentorship Q&A highlights ✨",
+      "timestamp": "3 weeks ago"
+    }
+  ]
+}
